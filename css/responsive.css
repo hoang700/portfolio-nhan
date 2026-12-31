@@ -1,0 +1,14 @@
+/* Tablet */
+@media (max-width: 960px) {
+  .menu-toggle { display: block; }
+  .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: .5rem; padding: 1rem; background: var(--surface); border-bottom: 1px solid var(--border); }
+  .menu.open { display: flex; }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .hero-grid, .about-grid, .contact-grid, .grid-2, .grid-3 { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .section { padding: 3rem 0; }
+  .avatar { width: 180px; height: 180px; }
+}
