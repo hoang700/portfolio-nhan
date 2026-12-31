@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio cá nhân của Nguyễn Huỳnh Nghĩa Nhân">
+  <title>Nguyễn Huỳnh Nghĩa Nhân | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Điều hướng chính">
+      <a href="#home" class="logo">Portfolio<span>.</span></a>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">☰</button>
+      <ul class="menu" id="menu">
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#goals">Mục tiêu</a></li>
+        <li><a href="#skills">Kỹ năng</a></li>
+        <li><a href="#education">Học vấn</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#extras">Chứng chỉ</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+      <button class="icon-btn" id="themeToggle" aria-label="Đổi giao diện sáng tối">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-hello">Xin chào, mình là</p>
+          <h1>Nguyễn Huỳnh Nghĩa Nhân</h1>
+          <p class="hero-role">Mình đang học <span id="typing">Android với Kotlin</span></p>
+          <p>Sinh viên tại Trường Đại Học Giao Thông Vận Tải TP.HCM, thích biến bài học thành ứng dụng dùng được.</p>
+          <div class="actions">
+            <a href="#projects" class="btn">Xem dự án</a>
+            <a href="#contact" class="btn btn-outline">Liên hệ</a>
+          </div>
+        </div>
+
+        <!-- bản mô phỏng Weather App chạy ngay trên web -->
+        <div class="phone" aria-label="Bản mô phỏng Weather App">
+          <form class="phone-search" id="weatherForm">
+            <input id="cityInput" list="cityList" placeholder="Tìm thành phố" aria-label="Tên thành phố">
+            <datalist id="cityList"></datalist>
+            <button type="submit">Tìm</button>
+          </form>
+          <div class="phone-weather" aria-live="polite">
+            <p class="phone-icon" id="weatherIcon"></p>
+            <p class="phone-temp" id="weatherTemp"></p>
+            <p class="phone-city" id="weatherCity"></p>
+            <p id="weatherDesc"></p>
+          </div>
+          <button type="button" class="phone-fav" id="favButton"></button>
+          <ul class="fav-list" id="favList" aria-label="Thành phố yêu thích"></ul>
+          <p class="phone-note">Bản mô phỏng, dùng dữ liệu mẫu</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="about">
+      <div class="container about-grid">
+        <img class="avatar" src="images/Me.jpg" alt="Ảnh đại diện của Nghĩa Nhân">
+        <div>
+          <h2>Giới thiệu bản thân</h2>
+          <dl class="info">
+            <dt>Họ tên</dt><dd>Nguyễn Huỳnh Nghĩa Nhân</dd>
+            <dt>Trường</dt><dd>Trường Đại Học Giao Thông Vận Tải TP.HCM </dd>
+            <dt>Ngành học</dt><dd>Công Nghệ Thông Tin</dd>
+            <dt>Định hướng</dt><dd>Lập trình viên Web</dd>
+          </dl>
+          <p>Mình đang học lập trình web, Hệ quản trị cơ sở dữ liệu và lập trình Android bằng Kotlin.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="goals">
+      <div class="container">
+        <h2>Mục tiêu nghề nghiệp</h2>
+        <div class="grid grid-2">
+          <article class="card">
+            <h3>Ngắn hạn</h3>
+            <p>Nắm vững HTML, CSS và JavaScript, hoàn thiện các dự án web cá nhân và tìm cơ hội thực tập lập trình web.</p>
+          </article>
+          <article class="card">
+            <h3>Dài hạn</h3>
+            <p>Trở thành lập trình viên Web có thể tự thiết kế, xây dựng và bảo trì một trang web hoàn chỉnh.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="skills">
+      <div class="container">
+        <h2>Kỹ năng</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <h3>Android</h3>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Intent &amp; Lifecycle</li><li>SharedPreferences</li><li>SQLite</li></ul>
+          </article>
+          <article class="card">
+            <h3>Web</h3>
+            <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          </article>
+          <article class="card">
+            <h3>Dữ liệu &amp; tích hợp</h3>
+            <ul class="tags"><li>SQL Server (đang học)</li><li>REST API</li><li>JSON</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="education">
+      <div class="container">
+        <h2>Học vấn, kinh nghiệm và hoạt động</h2>
+        <ol class="timeline">
+          <li><h3>Học vấn</h3><p>Trường Đại Học Giao Thông Vận Tải TP.HCM, ngành học: Công Nghệ Thông Tin</p>
+            <p>Học phần: Lập trình Android, Hệ quản trị cơ sở dữ liệu, Lập trình web.</p></li>
+          <li><h3>Kinh nghiệm dự án học tập</h3><p>Phát triển chức năng và giao diện cho ứng dụng Android xem thời tiết.</p></li>
+          <li><h3>Hoạt động và thành tích</h3><p>Chưa có</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <h2>Dự án cá nhân</h2>
+        <div class="filters" role="group" aria-label="Lọc dự án">
+          <button class="filter active" data-filter="all" aria-pressed="true">Tất cả</button>
+          <button class="filter" data-filter="android" aria-pressed="false">Android</button>
+          <button class="filter" data-filter="database" aria-pressed="false">Cơ sở dữ liệu</button>
+          <button class="filter" data-filter="web" aria-pressed="false">Web</button>
+        </div>
+        <div class="grid grid-3">
+          <article class="card project" data-category="android">
+            <img src="images/weather.svg" alt="Hình minh họa ứng dụng thời tiết">
+            <h3>Weather Viewing App</h3>
+            <p>Ứng dụng Android xem thời tiết theo thành phố hoặc vị trí hiện tại.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>OpenWeatherMap API</li></ul>
+            <button class="btn btn-small detail-btn">Chi tiết</button>
+            <template>
+              <p>Phần mình phụ trách: tìm thành phố, vị trí hiện tại (Fused Location), địa điểm yêu thích (SharedPreferences), tích hợp Weather API và giao diện <code>WeatherScreen.kt</code>.</p>
+              <p>Luồng xử lý: WeatherScreen → WeatherViewModel → WeatherRepository → WeatherApi → OpenWeatherMap.</p>
+              <p>Link mã nguồn: <mark>https://github.com/TranPhu24/Android_Group_11---Weather-viewing-app.git</mark></p>
+            </template>
+          </article>
+          <article class="card project" data-category="database">
+            <img src="images/database.svg" alt="Hình minh họa cơ sở dữ liệu">
+            <h3>Hệ thống AR-IMMS</h3>
+            <p>Đồ án học phần Hệ quản trị cơ sở dữ liệu, phạm vi toàn bộ hệ thống. Đang thực hiện.</p>
+            <ul class="tags"><li>SQL Server</li></ul>
+            <button class="btn btn-small detail-btn">Chi tiết</button>
+            <template>
+              <p>Yêu cầu của đồ án: xây dựng toàn bộ hệ thống AR-IMMS trên SQL Server.</p>
+            
+            </template>
+          </article>
+          <article class="card project" data-category="web">
+            <img src="images/web.svg" alt="Hình minh họa trang web portfolio">
+            <h3>Website Portfolio</h3>
+            <p>Trang web bạn đang xem: responsive, chế độ tối, lọc dự án, kiểm tra form.</p>
+            <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <button class="btn btn-small detail-btn">Chi tiết</button>
+            <template>
+              <p>Dùng semantic HTML, Flexbox, Grid và JavaScript thuần, không dùng thư viện ngoài.</p>
+             
+            </template>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="extras">
+      <div class="container">
+        <h2>Chứng chỉ, giải thưởng và sở thích</h2>
+        <div class="grid grid-3">
+          <article class="card"><h3>Chứng chỉ</h3><p>Chưa có</p></article>
+          <article class="card"><h3>Giải thưởng</h3><p>Chưa có</p></article>
+          <article class="card"><h3>Sở thích</h3><p>Đá Banh</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Liên hệ</h2>
+          <p>Địa điểm: TP. Hồ Chí Minh, Việt Nam</p>
+          <p>Email: nhan60753@gmail.com</p>
+          <p>GitHub: https://github.com/Nhan60753</p>
+        </div>
+        <form class="card contact-form" id="contactForm" novalidate>
+          <label for="name">Họ tên</label>
+          <input id="name" name="name" autocomplete="name" aria-describedby="nameError">
+          <small class="error" id="nameError"></small>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailError">
+          <small class="error" id="emailError"></small>
+          <label for="message">Lời nhắn</label>
+          <textarea id="message" name="message" rows="5" aria-describedby="messageError"></textarea>
+          <small class="error" id="messageError"></small>
+          <button type="submit" class="btn">Gửi lời nhắn</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> Nguyễn Huỳnh Nghĩa Nhân</p></footer>
+
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <button class="icon-btn modal-close" id="modalClose" aria-label="Đóng">✕</button>
+    <h3 id="modalTitle"></h3>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <button class="icon-btn to-top" id="toTop" aria-label="Lên đầu trang">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/weather-demo.js"></script>
+</body>
+</html>
